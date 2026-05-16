@@ -1,0 +1,44 @@
+{
+  "status": "killed",
+  "killed_at_stage": 2,
+  "kill_reason": "Analysis failed after 3 attempts",
+  "id": "1tb22sw",
+  "title": "I refused to pay for Wispr Flow (voice-to-text) so I spent two weeks rebuilding it",
+  "url": "https://reddit.com/r/SideProject/comments/1tb22sw/i_refused_to_pay_for_wispr_flow_voicetotext_so_i/",
+  "source": "reddit",
+  "score": 141,
+  "num_comments": 144,
+  "app_name": "i_refused_to_pay_for_wispr_flow_voice",
+  "summary": "I refused to pay for Wispr Flow (voice-to-text) so I spent two weeks rebuilding it",
+  "tech_stack": "Next.js + TypeScript + Tailwind CSS",
+  "_fallback_kill_stage": 2,
+  "_fallback_kill_reason": "Analysis failed after 3 attempts",
+  "_kill_report": "KILLS -- 2026-05-16\n\nTotal candidates evaluated: 99\nKilled: 99  |  Passed to MVP: 0\n\nBy stage:\n  Stage 1 (signal):       35 killed\n  Stage 2 (customer):     5 killed\n  Stage 3 (problem):      0 killed\n  Stage 4 (alternatives): 0 killed\n  Stage 5 (approach):     0 killed\n  Stage 6 (hypothesis):   0 killed\n",
+  "_total_evaluated": 99,
+  "_total_killed": 99,
+  "_fallback": true,
+  "_runners_up": [
+    {
+      "status": "killed",
+      "killed_at_stage": 2,
+      "kill_reason": "Analysis failed after 3 attempts",
+      "id": "hn_48145524",
+      "title": "Ask HN: How to be SOC2 Type 2 compliant as a solo-entreprenuer?",
+      "url": "https://news.ycombinator.com/item?id=48145524",
+      "source": "hackernews",
+      "score": 144,
+      "num_comments": 127
+    },
+    {
+      "status": "killed",
+      "killed_at_stage": 2,
+      "kill_reason": "Analysis failed after 3 attempts",
+      "id": "1tb3g2r",
+      "title": "Turns out the adult content industry is a minefield for solo founders",
+      "url": "https://reddit.com/r/SideProject/comments/1tb3g2r/turns_out_the_adult_content_industry_is_a/",
+      "source": "reddit",
+      "score": 170,
+      "num_comments": 82
+    }
+  ]
+}
